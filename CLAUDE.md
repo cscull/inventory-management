@@ -2,6 +2,10 @@
 
 Factory Inventory Management System Demo with GitHub integration - Full-stack application with Vue 3 frontend, Python FastAPI backend, and in-memory mock data (no database).
 
+## No GitHub Actions
+
+GitHub Actions is off on every repo in this account (Casey, 2026-12-20, after the account's Actions storage ran out). Don't add files under `.github/workflows`, don't re-enable or dispatch a workflow, and don't wait on or plan around CI checks on a pull request, because none will run. Build and test on Casey's Mac through a Remote Control session, or in the cloud session itself. The Claude Code review workflows that ran on pull requests and comments were removed.
+
 ## Critical Tool Usage Rules
 
 ### Subagents
